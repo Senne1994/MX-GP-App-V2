@@ -1176,7 +1176,7 @@
         },
         {
             "round": "5",
-            "gp": "SPAIN",
+            "gp": "EXTREMADURA",
             "loc": "M\u00e9rida",
             "date": "17 - 18 Apr",
             "mxgp": {
@@ -1231,7 +1231,7 @@
         {
             "round": "8",
             "gp": "PORTUGAL",
-            "loc": "TBA",
+            "loc": "Agueda",
             "date": "22 - 23 May",
             "mxgp": {
                 "overall": [],
@@ -1446,9 +1446,9 @@
         },
         {
             "round": "20",
-            "gp": "SWITZERLAND",
-            "loc": "TBA",
-            "date": "3 Oct",
+            "gp": "PAYERNE",
+            "loc": "Combremont-le-Petit",
+            "date": "2 - 3 Oct",
             "mxgp": {
                 "overall": [],
                 "quali": [],
